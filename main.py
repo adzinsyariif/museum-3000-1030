@@ -19,7 +19,8 @@
 
 import os
 
-LINE = "Self-checkout scanner, c. 2025: a shrine where shoppers performed their own labour, then waited to be accused of stealing."
+# Revision 1: drop the "shrine" metaphor (explains itself); state the unpaid-work fact plainly so the accusation lands harder.
+LINE = "Self-checkout scanner, c. 2025: where customers did the shop's work for free, then stood still while the machine decided if they were thieves."
 
 def main():
     os.makedirs("/output", exist_ok=True)
