@@ -20,7 +20,8 @@
 import os
 
 # Revision 1: drop the "shrine" metaphor (explains itself); state the unpaid-work fact plainly so the accusation lands harder.
-LINE = "Self-checkout scanner, c. 2025: where customers did the shop's work for free, then stood still while the machine decided if they were thieves."
+# Revision 2: full museum voice - "terminal", "Citizens", full stop after the date, "verdict" for deadpan authority; trusts the reader, no throat-clearing.
+LINE = "Self-checkout terminal, c. 2025. Citizens scanned their own groceries, unpaid, then awaited the machine's verdict on whether they had stolen them."
 
 def main():
     os.makedirs("/output", exist_ok=True)
